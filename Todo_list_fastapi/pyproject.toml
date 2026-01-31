@@ -1,0 +1,32 @@
+[project]
+name = "todo-api"
+version = "0.1.0"
+description = "A complete Todo List API with CRUD operations using FastAPI and Pydantic"
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+dependencies = [
+    "fastapi>=0.95.0",
+    "uvicorn>=0.22.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+]
+readme = "README.md"
+requires-python = ">= 3.8"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "httpx>=0.24.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["todo_api*"]
+
+[tool.uv]
+index-url = "https://pypi.org/simple/"
